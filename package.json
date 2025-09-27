@@ -1,0 +1,20 @@
+{
+  "name": "dika-bot",
+  "version": "1.0.0",
+  "description": "dikabot is a learning bot",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bot",
+    "telepgram-bot"
+  ],
+  "author": "dika",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
